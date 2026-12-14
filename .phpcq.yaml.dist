@@ -44,9 +44,7 @@ phpcq:
     - 12CE0F1D262429A5
     - 99BF4D9A33D65E1E
     # PHP_CodeSniffer
-    - 5E6DDE998AB73B8E
-    - A978220305CD5C32
-    - 97B02DD8E5071466
+    - 96E91A992CF22FF4
     # Composer normalize
     - C00543248C87FB13
     # phpmd
