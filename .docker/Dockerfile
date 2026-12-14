@@ -1,7 +1,7 @@
 FROM composer:latest AS composer
 
 FROM php:8.3-cli-bookworm
-LABEL maintainer="Christian Schiffler <christian.schiffler@econsor.de>"
+LABEL maintainer="Christian Schiffler <c.schiffler@cyberspectrum.de>"
 
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt update \
